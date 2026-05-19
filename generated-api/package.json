@@ -1,0 +1,42 @@
+{
+  "name":  "credit-builder-api",
+  "version": "1.0.0",
+  "description": "Backend API for the Reliability Index Explorer frontend assignment.  This API computes a Reliability Index (0–100) from bank transaction data and serves transaction history for visualization.  ## Available Users Use the discovery endpoint (`GET /`) to see available user IDs.  ## Data Range Transaction data covers **September 2025 through June 2027**.  ## Scoring Model The reliability index is computed from 4 components: - **Income Regularity** (0–25 pts): How consistently income appears each month - **Income Coverage Ratio** (0–25 pts): Whether income covers essential expenses - **Essential Payments Consistency** (0–25 pts): Regular essential bill payments - **Resilience Adjustments** (−20 to +25 pts): Savings, penalties, risk spending  ## Score Bands - LOW: 0–49 - MEDIUM: 50–74 - HIGH: 75–100  ## Streaming Updates The `/transaction-events` endpoint provides Server-Sent Events (SSE) for real-time transaction updates. ",
+  "main": "index.js",
+  "scripts": {
+    "prestart": "npm install",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "openapi-generator",
+    "openapi"
+  ],
+  "license": "Unlicense",
+  "private": true,
+  "dependencies": {
+    "body-parser": "^1.19.0",
+    "camelcase": "^5.3.1",
+    "cookie-parser": "^1.4.4",
+    "cors": "^2.8.5",
+    "express": "^4.16.4",
+    "express-openapi-validator": "^4.13.8",
+    "js-yaml": "^3.3.0",
+    "ono": "^5.0.1",
+    "openapi-sampler": "^1.0.0-beta.15",
+    "swagger-ui-express": "^4.0.2",
+    "winston": "^3.2.1"
+  },
+  "devDependencies": {
+    "chai": "^4.2.0",
+    "chai-as-promised": "^7.1.1",
+    "eslint": "^5.16.0",
+    "eslint-config-airbnb-base": "^14.0.0",
+    "eslint-plugin-import": "^2.17.2",
+    "mocha": "^7.1.1"
+  },
+  "eslintConfig": {
+    "env": {
+      "node": true
+    }
+  }
+}

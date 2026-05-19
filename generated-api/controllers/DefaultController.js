@@ -1,0 +1,38 @@
+/**
+ * The DefaultController file is a very simple one, which does not need to be changed manually,
+ * unless there's a case where business logic routes the request to an entity which is not
+ * the service.
+ * The heavy lifting of the Controller item is done in Request.js - that is where request
+ * parameters are extracted and sent to the service, and where response is handled.
+ */
+
+const Controller = require('./Controller');
+const service = require('../services/DefaultService');
+const apiUsersUserIdReliabilityGET = async (request, response) => {
+  await Controller.handleRequest(request, response, service.apiUsersUserIdReliabilityGET);
+};
+
+const apiUsersUserIdTransactionEventsGET = async (request, response) => {
+  await Controller.handleRequest(request, response, service.apiUsersUserIdTransactionEventsGET);
+};
+
+const apiUsersUserIdTransactionsGET = async (request, response) => {
+  await Controller.handleRequest(request, response, service.apiUsersUserIdTransactionsGET);
+};
+
+const healthGET = async (request, response) => {
+  await Controller.handleRequest(request, response, service.healthGET);
+};
+
+const rootGET = async (request, response) => {
+  await Controller.handleRequest(request, response, service.rootGET);
+};
+
+
+module.exports = {
+  apiUsersUserIdReliabilityGET,
+  apiUsersUserIdTransactionEventsGET,
+  apiUsersUserIdTransactionsGET,
+  healthGET,
+  rootGET,
+};
